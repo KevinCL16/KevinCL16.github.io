@@ -20,6 +20,40 @@
   if (year) year.textContent = new Date().getFullYear();
 
   const newsList = document.querySelector('#news .news-list');
+  const latestNews = document.querySelector('.hero-news-list');
+  if (latestNews && newsList) {
+    Array.from(newsList.querySelectorAll('.news-item')).slice(0, 3).forEach(function (entry) {
+      const title = entry.querySelector('.news-text strong');
+      if (!title) return;
+
+      const link = document.createElement('a');
+      link.className = 'hero-news-item';
+      const sourceLink = entry.matches('a') ? entry : entry.querySelector('a');
+      link.href = entry.id ? '#' + entry.id : (sourceLink?.getAttribute('href') || '#news');
+      if (!entry.id && sourceLink?.target === '_blank') {
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      }
+
+      const headline = document.createElement('span');
+      headline.className = 'hero-news-title';
+      headline.textContent = title.textContent;
+
+      const metadata = document.createElement('span');
+      metadata.className = 'hero-news-meta';
+      metadata.textContent = [entry.querySelector('.news-date')?.textContent, entry.querySelector('.news-type')?.textContent]
+        .filter(Boolean).join(' · ');
+
+      const arrow = document.createElement('span');
+      arrow.className = 'hero-news-arrow';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = link.target === '_blank' ? '↗' : '↓';
+
+      link.append(headline, metadata, arrow);
+      latestNews.append(link);
+    });
+  }
+
   if (newsList && !newsList.querySelector('[data-news="organizing-intelligence-over-time"]')) {
     const entries = [
       {
