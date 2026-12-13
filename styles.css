@@ -71,6 +71,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 .hero h1, h2, h3 { font-family: inherit; font-weight: 650; letter-spacing: -.045em; }
 .hero h1 { max-width: none; margin: 0; font-size: min(3.75vw, 42px); line-height: 1.02; text-wrap: balance; }
+.hero h1 span { white-space: nowrap; }
 .hero h1 em { display: inline-block; color: var(--accent); font-style: normal; }
 
 .hero-lower {
@@ -211,7 +212,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 
   .hero { padding: 40px 0 72px; }
   .hero-head { margin-bottom: 30px; }
-  .hero h1 { max-width: 100%; font-size: clamp(31px, 9vw, 48px); line-height: 1.08; }
+  .hero h1 { max-width: 100%; font-size: clamp(28px, 8.7vw, 48px); line-height: 1.08; }
   .hero-lower { display: block; }
   .hero-lede { font-size: 17px; }
   .hero-portrait-wrap { justify-self: start; width: min(100%, 230px); margin-top: 48px; }
