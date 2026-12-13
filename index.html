@@ -1,314 +1,421 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhiyu Yang is a CS PhD student studying collaborative AI agents that maintain continuity, learn from interaction, and adjust their effort over time.">
-  <meta name="theme-color" content="#f6f5f0">
-  <meta property="og:title" content="Zhiyu Yang — Research">
-  <meta property="og:description" content="Research on collaborative AI agents that unfold, learn, and adapt over time.">
-  <meta property="og:type" content="website">
-  <title>Zhiyu Yang — Research</title>
-  <link rel="stylesheet" href="styles.css?v=news-type-2">
-  <link rel="stylesheet" href="news.css?v=3">
-</head>
-<body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Zhiyu Yang home">
-        <span class="brand-mark">ZY</span>
-        <span class="brand-name">Zhiyu Yang</span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span>Menu</span>
-        <span class="menu-line" aria-hidden="true"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#focus">Research</a>
-        <a href="#work">Publications</a>
-        <a href="#news">News</a>
-        <a href="#background">Background</a>
-        <a class="nav-external" href="https://github.com/KevinCL16" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Zhiyu Yang is a CS PhD student studying collaborative AI agents that maintain continuity, learn from interaction, and adjust their effort over time."
+    />
+    <meta name="theme-color" content="#f6f9fd" />
+    <meta property="og:title" content="Zhiyu Yang — Research" />
+    <meta property="og:description" content="Research on collaborative AI agents that unfold, learn, and adapt over time." />
+    <meta property="og:type" content="website" />
+    <title>Zhiyu Yang — Research</title>
+    <link rel="stylesheet" href="home.css?v=b4" />
+    <script defer src="script.js?v=latest-news"></script>
+    <script defer src="home.js?v=b4"></script>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="site" id="top">
+        <header>
+          <div class="wrap intro">
+            <div class="identity">
+              <img class="face" width="190" height="190" alt="Zhiyu Yang" src="assets/portrait.jpg" />
+              <div class="who">
+                <h1>Zhiyu Yang <span lang="zh-Hans">杨致宇</span></h1>
+                <p>PhD student in Computer Science<br />The University of Texas at Dallas</p>
+              </div>
+              <div class="personal" id="site-nav">
+                <a href="mailto:kelvin.yangzhiyu@outlook.com" target="_blank" rel="noopener noreferrer"
+                  ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <rect x="2" y="4.5" width="20" height="15" rx="2.25" />
+                    <path d="m3 6 9 7 9-7" /></svg
+                  >Email</a
+                ><a href="https://scholar.google.com/citations?user=KLbbYf0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                  ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="m1 9 11-6 11 6-11 6zM5 11.5V17q7 6 14 0v-5.5M22 10v7" /></svg
+                  ><span class="long">Google </span>Scholar</a
+                ><a href="https://github.com/KevinCL16" target="_blank" rel="noopener noreferrer"
+                  ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24">
+                    <path
+                      d="M8 21v-3.5c-3 .9-4.1-1.4-4.1-1.4M16 21v-3a3.3 3.3 0 0 0-1-2.5c3.6-.4 6-2.1 6-6.3a5 5 0 0 0-1.4-3.6 5 5 0 0 0-.1-3.6s-1.4-.5-4.2 1.4A16 16 0 0 0 12 3a16 16 0 0 0-3.3.4C5.9 1.5 4.5 2 4.5 2a5 5 0 0 0-.1 3.6A5 5 0 0 0 3 9.2c0 4.2 2.4 5.9 6 6.3A3.3 3.3 0 0 0 8 18"
+                    /></svg
+                  >GitHub</a
+                ><a href="cv.html" target="_blank" rel="noopener noreferrer"
+                  ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6M9 16h4" /></svg>CV</a
+                >
+              </div>
+            </div>
+            <div class="claim">
+              <p>
+                <span class="slogan">I study how <span>human–AI</span> collaboration <em>improves over time.</em></span>
+              </p>
+              <svg
+                class="thread"
+                viewBox="0 0 416 42"
+                aria-hidden="true"
+                fill="none"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path d="M4 31H63C100 31 96 8 136 8H169C210 8 204 31 245 31H275C310 31 306 15 345 15H410" stroke="#92b1d6" />
+                <path d="M4 8H63C100 8 96 31 136 31H169C210 31 204 8 245 8H275C310 8 306 15 345 15H410" stroke="#315d9a" />
+                <g fill="#fbfcff" stroke="#7e9fca">
+                  <circle cx="4" cy="31" r="3" />
+                  <circle cx="152" cy="8" r="4" />
+                  <circle cx="260" cy="31" r="4" />
+                </g>
+                <g fill="#315d9a">
+                  <circle cx="4" cy="8" r="3.6" />
+                  <circle cx="152" cy="31" r="4.5" />
+                  <circle cx="260" cy="8" r="4.5" />
+                  <circle cx="410" cy="15" r="5" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </header>
+        <main class="wrap">
+          <section class="latest" id="latest">
+            <div class="sh">
+              <h2 id="latest-news-heading">Latest news</h2>
+              <time hidden></time
+              ><a href="#news"
+                >All news <svg viewBox="0 0 20 20" aria-hidden="true" class="down"><path d="M10 2v15M3 10l7 7 7-7" /></svg
+              ></a>
+            </div>
+            <div class="gallery"></div>
+            <template id="news-preview">
+              <article class="story">
+                <button type="button" class="art" aria-haspopup="dialog">
+                  <img alt="" /><span
+                    ><svg
+                      viewBox="0 0 22 22"
+                      aria-hidden="true"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M13 4h5v5m-5 0 5-5M4 13v5h5m0-5-5 5" /></svg
+                  ></span>
+                </button>
+                <div class="copy">
+                  <h3><a></a></h3>
+                  <p></p>
+                </div>
+              </article>
+            </template>
+          </section>
+          <section class="more pubs" id="work">
+            <div class="sh">
+              <h2>Selected publications</h2>
+              <a href="https://scholar.google.com/citations?user=KLbbYf0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                >Google Scholar<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+              ></a>
+            </div>
+            <article id="work-dsdbench">
+              <div class="journal">DSDBench</div>
+              <div class="publine">
+                <a class="pubthumb" href="https://aclanthology.org/2025.emnlp-main.878/" target="_blank" rel="noopener noreferrer"
+                  ><img alt="DSDBench overview" src="assets/figures/dsdbench.jpg"
+                /></a>
+                <div>
+                  <h3>
+                    <a href="https://aclanthology.org/2025.emnlp-main.878/" target="_blank" rel="noopener noreferrer"
+                      >Why Stop at One Error? Benchmarking LLMs as Data Science Code Debuggers for Multi-Hop and Multi-Bug Errors</a
+                    >
+                  </h3>
+                  <p class="conference">EMNLP 2025 Main · Oral</p>
+                  <div class="minilinks">
+                    <a href="https://aclanthology.org/2025.emnlp-main.878/" target="_blank" rel="noopener noreferrer"
+                      >ACL Anthology<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://arxiv.org/abs/2503.22388" target="_blank" rel="noopener noreferrer"
+                      >arXiv<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://github.com/KevinCL16/DSDBench" target="_blank" rel="noopener noreferrer"
+                      >Code<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article id="work-matplotagent">
+              <div class="journal">MatPlotAgent</div>
+              <div class="publine">
+                <a class="pubthumb" href="https://aclanthology.org/2024.findings-acl.701/" target="_blank" rel="noopener noreferrer"
+                  ><img alt="MatPlotAgent overview" src="assets/figures/matplotagent.jpg"
+                /></a>
+                <div>
+                  <h3>
+                    <a href="https://aclanthology.org/2024.findings-acl.701/" target="_blank" rel="noopener noreferrer"
+                      >Method and Evaluation for LLM-Based Agentic Scientific Data Visualization</a
+                    >
+                  </h3>
+                  <p class="conference">ACL 2024 Findings</p>
+                  <div class="minilinks">
+                    <a href="https://aclanthology.org/2024.findings-acl.701/" target="_blank" rel="noopener noreferrer"
+                      >ACL Anthology<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://arxiv.org/abs/2402.11453" target="_blank" rel="noopener noreferrer"
+                      >arXiv<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://github.com/thunlp/MatPlotAgent" target="_blank" rel="noopener noreferrer"
+                      >Code<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article id="work-compactrag">
+              <div class="journal">CompactRAG</div>
+              <div class="publine">
+                <a class="pubthumb" href="https://arxiv.org/abs/2602.05728" target="_blank" rel="noopener noreferrer"
+                  ><img alt="CompactRAG overview" src="assets/figures/compactrag.jpg"
+                /></a>
+                <div>
+                  <h3>
+                    <a href="https://arxiv.org/abs/2602.05728" target="_blank" rel="noopener noreferrer"
+                      >Reducing LLM Calls and Token Overhead in Multi-Hop Question Answering</a
+                    >
+                  </h3>
+                  <p class="conference">WWW 2026</p>
+                  <div class="minilinks">
+                    <a href="https://arxiv.org/abs/2602.05728" target="_blank" rel="noopener noreferrer"
+                      >arXiv<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://dl.acm.org/doi/10.1145/3774904.3792512" target="_blank" rel="noopener noreferrer"
+                      >ACM DL<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                    ><a href="https://github.com/How-Young-X/CompactRAG" target="_blank" rel="noopener noreferrer"
+                      >Code<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+          <section class="more" id="news">
+            <!-- Add news articles here, newest first. The first three appear above.
+     Provide a unique id, a date, h3 and paragraph. Preview text and figure attributes are optional. -->
+            <div class="sh">
+              <h2>All news</h2>
+              <a href="#latest">Latest news ↑</a>
+            </div>
+            <article
+              id="openresearchflow"
+              data-title="OpenResearchFlow"
+              data-summary="AI interviews help researchers trace decisions that never made it into the paper."
+              data-image="assets/figures/openresearchflow.png"
+              data-alt="OpenResearchFlow interview and graph review workflow"
+              data-credit="OpenResearchFlow · Figure 2"
+            >
+              <div class="when"><time datetime="2026-12">Dec 2026</time><span>System demo</span></div>
+              <h3><a href="assets/papers/openresearchflow.pdf" target="_blank" rel="noopener noreferrer">OpenResearchFlow</a></h3>
+              <p>
+                We combine AI interviews with interactive graph annotation to reconstruct research trajectories and capture the reasoning that
+                project records often omit.
+              </p>
+              <div class="minilinks">
+                <a href="assets/papers/openresearchflow.pdf" target="_blank" rel="noopener noreferrer"
+                  >Paper<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                ><a href="https://openresearchflow.org/" target="_blank" rel="noopener noreferrer"
+                  >Live demo<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                ><a href="https://www.youtube.com/watch?v=Bbzxpz4N8w4" target="_blank" rel="noopener noreferrer"
+                  >Video<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                ></a>
+              </div>
+            </article>
+            <article
+              id="vendor-onboarding"
+              data-title="Remembering Is Not Being Right"
+              data-summary="Agents kept their notes but acted on incorrect values without checking them."
+              data-image="assets/figures/vendor-onboarding.svg"
+              data-alt="Two failure modes in Vendor Onboarding, adapted from Figure 1"
+              data-credit="Adapted from Figure 1 · Vendor Onboarding"
+            >
+              <div class="when"><time datetime="2026-12">Dec 2026</time><span>arXiv</span></div>
+              <h3>
+                <a href="https://arxiv.org/abs/2612.11030" target="_blank" rel="noopener noreferrer"
+                  >Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It</a
+                >
+              </h3>
+              <p>
+                On Vendor Onboarding, context compaction eliminated missed actions, yet agents still acted on incorrect values from their own
+                records.
+              </p>
+              <div class="minilinks">
+                <a href="https://arxiv.org/abs/2612.11030" target="_blank" rel="noopener noreferrer"
+                  >Paper<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                ><a href="https://github.com/R0k1e/vendor-onboarding" target="_blank" rel="noopener noreferrer"
+                  >Code<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                ></a>
+              </div>
+            </article>
+            <article
+              id="perdura"
+              data-title="Perdura"
+              data-summary="The model chooses each action. The runtime keeps track of the task."
+              data-image="assets/figures/perdura.jpg"
+              data-alt="Perdura execution ledger, persistent namespace and work lifecycle"
+              data-credit="Perdura · Runtime architecture"
+            >
+              <div class="when"><time datetime="2026-12">Dec 2026</time><span>arXiv</span></div>
+              <h3>
+                <a href="https://arxiv.org/abs/2612.05288" target="_blank" rel="noopener noreferrer"
+                  >Perdura: The Model Decides, the Runtime Keeps State</a
+                >
+              </h3>
+              <p>
+                Perdura tracks task state in a running program and reaches the score–cost Pareto frontier in seven of eight model–benchmark
+                settings.
+              </p>
+              <div class="minilinks">
+                <a href="https://arxiv.org/abs/2612.05288" target="_blank" rel="noopener noreferrer"
+                  >Paper<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+                ><a href="https://github.com/R0k1e/perdura-agent" target="_blank" rel="noopener noreferrer"
+                  >Code<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+                ></a>
+              </div>
+            </article>
+            <article id="visual-critique">
+              <div class="when"><time datetime="2026-12">Dec 2026</time><span>arXiv</span></div>
+              <h3>
+                <a href="https://arxiv.org/abs/2611.38442" target="_blank" rel="noopener noreferrer"
+                  >When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation</a
+                >
+              </h3>
+              <p>When structured visual feedback fixes flawed scientific plots and when it over-edits good ones.</p>
+              <div class="minilinks"></div>
+            </article>
+            <article id="organizing-intelligence-over-time">
+              <div class="when"><time datetime="2026-09">Sep 2026</time><span>Survey · Position</span></div>
+              <h3>
+                <a href="organizing-intelligence-over-time.html" target="_blank" rel="noopener noreferrer">Organizing Intelligence Over Time</a>
+              </h3>
+              <p>Human–AI collaboration as joint cognitive development.</p>
+              <div class="minilinks"></div>
+            </article>
+            <article id="awesome-longitudinal-ai-agents">
+              <div class="when"><time datetime="2026-09">Sep 2026</time><span>Literature map</span></div>
+              <h3>
+                <a href="https://github.com/KevinCL16/awesome-longitudinal-ai-agents" target="_blank" rel="noopener noreferrer"
+                  >Awesome Longitudinal AI Agents</a
+                >
+              </h3>
+              <p>A curated map of research on agents and Human–AI systems that change through accumulated experience.</p>
+              <div class="minilinks"></div>
+            </article>
+            <article id="harness-learning">
+              <div class="when"><time datetime="2026-09">Sep 2026</time><span>Essay</span></div>
+              <h3><a href="harness-learning.html" target="_blank" rel="noopener noreferrer">The Harness Learning Stack</a></h3>
+              <p>A post-training-like stack around environments, trajectories, graders, credit assignment, and harness updates.</p>
+              <div class="minilinks"></div>
+            </article>
+            <article id="ai-experience-loops">
+              <div class="when"><time datetime="2026-08">Aug 2026</time><span>Essay</span></div>
+              <h3>
+                <a href="https://kelvinyang.notion.site/AI-3b09cede387180fbb669f3065c483746" target="_blank" rel="noopener noreferrer"
+                  >AI 的下一场竞争，不是模型能力，而是经验循环</a
+                >
+              </h3>
+              <p>关于真实人机交互经验如何被记录、提炼，并重新进入个人或组织的学习循环。</p>
+              <div class="minilinks"></div>
+            </article>
+          </section>
+          <section class="more" id="focus">
+            <div class="sh">
+              <h2>Research</h2>
+              <a href="#top">Back to top ↑</a>
+            </div>
+            <p class="subline">I study how agents persist, learn from experience, and spend intelligence where it matters.</p>
+            <article>
+              <h3>Persistent agents</h3>
+              <p>Maintaining context, state, and task continuity across long-running human–agent work.</p>
+            </article>
+            <article>
+              <h3>Learning from interaction</h3>
+              <p>Turning real feedback, corrections, and outcomes into signals that can improve future behavior.</p>
+            </article>
+            <article>
+              <h3>Adaptive agent systems</h3>
+              <p>Helping agents adjust their behavior and effort as tasks, feedback, and collaboration with people evolve.</p>
+            </article>
+          </section>
+          <section class="more" id="background">
+            <div class="sh">
+              <h2>Background</h2>
+              <a href="#top">Back to top ↑</a>
+            </div>
+            <article>
+              <div class="ptitle">
+                <h3>University of Texas at Dallas</h3>
+                <span>2025–</span>
+              </div>
+              <p>CS PhD</p>
+            </article>
+            <article>
+              <div class="ptitle">
+                <h3>Singapore Management University</h3>
+                <span>2024–2025</span>
+              </div>
+              <p>
+                Research Assistant · Mentored by <a href="https://dengyang17.github.io/" target="_blank" rel="noopener noreferrer">Yang Deng</a>
+              </p>
+            </article>
+            <article>
+              <div class="ptitle">
+                <h3>THUNLP · ModelBest · OpenBMB</h3>
+                <span>2023–2024</span>
+              </div>
+              <p>
+                Research Intern · Mentored by
+                <a href="https://scholar.google.com/citations?user=5vm5yAMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"
+                  >Shuo Wang</a
+                >
+              </p>
+            </article>
+            <article>
+              <div class="ptitle">
+                <h3>Beijing Language and Culture University</h3>
+                <span>2021–2024</span>
+              </div>
+              <p>M.Eng. in Computer Science and Technology</p>
+            </article>
+            <article>
+              <div class="ptitle">
+                <h3>Sichuan University</h3>
+                <span>2017–2021</span>
+              </div>
+              <p>B.Eng. in Computer Science and Technology</p>
+            </article>
+          </section>
+          <footer id="contact">
+            <span>© <span id="current-year">2026</span> Zhiyu Yang</span>
+            <a href="https://www.linkedin.com/in/zhiyu-yang-81b9961aa/" target="_blank" rel="noopener noreferrer"
+              >LinkedIn<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg
+            ></a>
+            <a href="mailto:kelvin.yangzhiyu@outlook.com" target="_blank" rel="noopener noreferrer"
+              >Email<svg viewBox="0 0 20 20" aria-hidden="true" class="out"><path d="M4 16 16 4M5 4h11v11" /></svg></a
+            ><a href="#top">Back to top ↑</a>
+          </footer>
+        </main>
+      </div>
     </div>
-  </header>
-
-  <main id="top">
-    <section class="hero section-rule">
-      <div class="wrap hero-grid">
-        <div class="hero-head">
-          <p class="eyebrow">Zhiyu Yang · CS PhD @ UT Dallas</p>
-          <h1>I study how <span>human–AI</span> collaboration <em>improves over time.</em></h1>
-        </div>
-
-        <div class="hero-lower">
-          <div class="hero-copy">
-            <p class="hero-lede">I study how agents persist, learn from experience, and spend intelligence where it matters.</p>
-            <p class="hero-history">Research experience: SMU · THUNLP · ModelBest · OpenBMB</p>
-
-            <section class="hero-news" aria-labelledby="latest-news-heading">
-              <div class="hero-news-heading">
-                <h2 id="latest-news-heading">Latest news</h2>
-                <a class="hero-link" href="#news">All news <span aria-hidden="true">↓</span></a>
-              </div>
-              <div class="hero-news-list"></div>
-            </section>
-
-            <div class="hero-actions" aria-label="Homepage links">
-              <a class="hero-link hero-link-primary" href="#work">Selected work <span aria-hidden="true">↓</span></a>
-              <a class="hero-link" href="https://scholar.google.com/citations?user=KLbbYf0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
-              <a class="hero-link" href="cv.html">CV <span aria-hidden="true">↗</span></a>
-              <a class="hero-link" href="https://github.com/KevinCL16" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-
-          <div class="hero-portrait-wrap">
-            <div class="portrait-frame">
-              <img class="hero-portrait" src="assets/portrait.jpg" alt="Portrait of Zhiyu Yang">
-            </div>
-            <p class="portrait-caption"><span class="caption-dot"></span> AI agents, real-world evaluation, and human–AI collaboration.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-rule" id="focus">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="section-label">Research</p>
-          <div>
-            <h2>Agents that persist, learn, and adapt.</h2>
-            <p class="section-intro">The common thread is continuity: how an agent keeps its bearings, learns from experience, and adjusts as the task, context, and relationship with a person evolve.</p>
-          </div>
-        </div>
-
-        <div class="focus-grid">
-          <article class="focus-item">
-            <h3>Persistent agents</h3>
-            <p>Maintaining context, state, and task continuity across long-running human–agent work.</p>
-          </article>
-          <article class="focus-item">
-            <h3>Learning from interaction</h3>
-            <p>Turning real feedback, corrections, and outcomes into signals that can improve future behavior.</p>
-          </article>
-          <article class="focus-item">
-            <h3>Adaptive agent systems</h3>
-            <p>Helping agents adjust their behavior and effort as tasks, feedback, and collaboration with people evolve.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-rule" id="work">
-      <div class="wrap">
-        <div class="section-heading section-heading-inline">
-          <div>
-            <p class="section-label">Selected work</p>
-            <h2>Selected publications.</h2>
-          </div>
-          <a class="text-link" href="https://scholar.google.com/citations?user=KLbbYf0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">All publications <span aria-hidden="true">↗</span></a>
-        </div>
-
-        <div class="work-list">
-          <article class="work-item" id="work-dsdbench">
-            <div class="work-main">
-              <div class="work-title-row">
-                <h3>DSDBench</h3>
-                <p class="venue">EMNLP 2025 Main · Oral</p>
-              </div>
-              <p class="work-full-title">Why Stop at One Error? Benchmarking LLMs as Data Science Code Debuggers for Multi-Hop and Multi-Bug Errors</p>
-              <p class="work-description">A data-science debugging benchmark for tracing multi-hop logical errors and resolving multiple bugs in realistic code.</p>
-              <div class="work-links">
-                <a href="https://aclanthology.org/2025.emnlp-main.878/" target="_blank" rel="noopener noreferrer">ACL Anthology <span aria-hidden="true">↗</span></a>
-                <a href="https://arxiv.org/abs/2503.22388" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/KevinCL16/DSDBench" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="work-item" id="work-matplotagent">
-            <div class="work-main">
-              <div class="work-title-row">
-                <h3>MatPlotAgent</h3>
-                <p class="venue">ACL 2024 Findings</p>
-              </div>
-              <p class="work-full-title">Method and Evaluation for LLM-Based Agentic Scientific Data Visualization</p>
-              <p class="work-description">A visual-feedback agent that turns natural-language requests into scientific visualizations, then uses the rendered chart to repair its own code.</p>
-              <div class="work-links">
-                <a href="https://aclanthology.org/2024.findings-acl.701/" target="_blank" rel="noopener noreferrer">ACL Anthology <span aria-hidden="true">↗</span></a>
-                <a href="https://arxiv.org/abs/2402.11453" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/thunlp/MatPlotAgent" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="work-item" id="work-compactrag">
-            <div class="work-main">
-              <div class="work-title-row">
-                <h3>CompactRAG</h3>
-                <p class="venue">WWW 2026</p>
-              </div>
-              <p class="work-full-title">Reducing LLM Calls and Token Overhead in Multi-Hop Question Answering</p>
-              <p class="work-description">A cost-efficient multi-hop reasoning framework that separates offline corpus restructuring from online inference and keeps the main LLM to two calls.</p>
-              <div class="work-links">
-                <a href="https://arxiv.org/abs/2602.05728" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-                <a href="https://dl.acm.org/doi/10.1145/3774904.3792512" target="_blank" rel="noopener noreferrer">ACM DL <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/How-Young-X/CompactRAG" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-rule" id="news">
-      <div class="wrap">
-        <div class="section-heading section-heading-inline news-heading">
-          <div>
-            <p class="section-label">News</p>
-            <h2>Recent updates.</h2>
-          </div>
-        </div>
-
-        <div class="news-list">
-          <article class="news-item" id="openresearchflow">
-            <time class="news-date" datetime="2026-12">Dec 2026</time>
-            <span class="news-type">System demo</span>
-            <div class="news-text">
-              <strong>OpenResearchFlow</strong><span class="news-summary"> — We combine AI interviews with interactive graph annotation to reconstruct research trajectories and capture the reasoning that project records often omit.</span>
-              <div class="work-links news-links">
-                <a href="assets/papers/openresearchflow.pdf" title="OpenResearchFlow: Collecting Authentic Research Trajectories through Interactive Graph Annotation (PDF)" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a href="https://openresearchflow.org/" target="_blank" rel="noopener noreferrer">Live demo</a>
-                <a href="https://www.youtube.com/watch?v=Bbzxpz4N8w4" target="_blank" rel="noopener noreferrer">Watch video (2:30)</a>
-              </div>
-            </div>
-          </article>
-          <article class="news-item" id="vendor-onboarding">
-            <time class="news-date" datetime="2026-12">Dec 2026</time>
-            <span class="news-type">arXiv</span>
-            <div class="news-text">
-              <strong>Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It</strong><span class="news-summary"> — On Vendor Onboarding, context compaction eliminated missed actions, yet agents still acted on incorrect values from their own records.</span>
-              <div class="work-links news-links">
-                <a href="https://arxiv.org/abs/2612.11030" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a href="https://github.com/R0k1e/vendor-onboarding" target="_blank" rel="noopener noreferrer">Code</a>
-              </div>
-            </div>
-          </article>
-          <article class="news-item" id="perdura">
-            <time class="news-date" datetime="2026-12">Dec 2026</time>
-            <span class="news-type">arXiv</span>
-            <div class="news-text">
-              <strong>Perdura: The Model Decides, the Runtime Keeps State</strong><span class="news-summary"> — Perdura tracks task state in a running program and reaches the score–cost Pareto frontier in seven of eight model–benchmark settings.</span>
-              <div class="work-links news-links">
-                <a href="https://arxiv.org/abs/2612.05288" target="_blank" rel="noopener noreferrer">Paper</a>
-                <a href="https://github.com/R0k1e/perdura-agent" target="_blank" rel="noopener noreferrer">Code</a>
-              </div>
-            </div>
-          </article>
-          <a class="news-item" href="https://arxiv.org/abs/2611.38442" target="_blank" rel="noopener noreferrer">
-            <time class="news-date" datetime="2026-12">Dec 2026</time>
-            <span class="news-type">arXiv</span>
-            <span class="news-text"><strong>When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation</strong><span class="news-summary"> — When structured visual feedback fixes flawed scientific plots and when it over-edits good ones.</span></span>
-            <span class="news-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="news-item" data-news="organizing-intelligence-over-time" href="/organizing-intelligence-over-time.html">
-            <time class="news-date">Sep 2026</time>
-            <span class="news-type">Survey · Position</span>
-            <span class="news-text"><strong>Organizing Intelligence Over Time</strong><span class="news-summary"> — Human–AI collaboration as joint cognitive development.</span></span>
-            <span class="news-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="news-item" href="https://github.com/KevinCL16/awesome-longitudinal-ai-agents" target="_blank" rel="noopener noreferrer">
-            <time class="news-date">Sep 2026</time>
-            <span class="news-type">Literature map</span>
-            <span class="news-text"><strong>Awesome Longitudinal AI Agents</strong><span class="news-summary"> — A curated map of research on agents and Human–AI systems that change through accumulated experience.</span></span>
-            <span class="news-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="news-item" href="/harness-learning.html">
-            <time class="news-date">Sep 2026</time>
-            <span class="news-type">Essay</span>
-            <span class="news-text"><strong>The Harness Learning Stack</strong><span class="news-summary"> — A post-training-like stack around environments, trajectories, graders, credit assignment, and harness updates.</span></span>
-            <span class="news-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="news-item" href="https://kelvinyang.notion.site/AI-3b09cede387180fbb669f3065c483746" target="_blank" rel="noopener noreferrer">
-            <time class="news-date">Aug 2026</time>
-            <span class="news-type">Essay</span>
-            <span class="news-text"><strong>AI 的下一场竞争，不是模型能力，而是经验循环</strong><span class="news-summary"> — 关于真实人机交互经验如何被记录、提炼，并重新进入个人或组织的学习循环。</span></span>
-            <span class="news-arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-rule" id="background">
-      <div class="wrap background-grid">
+    <dialog aria-labelledby="zoomTitle">
+      <div class="zoomhead">
         <div>
-          <p class="section-label">Background</p>
-          <h2>Academic and research background.</h2>
-          <p class="section-intro">Education and research experience.</p>
+          <h2 id="zoomTitle"></h2>
+          <div id="credit"></div>
         </div>
-
-        <div class="timeline" aria-label="Education and research experience">
-          <div class="timeline-item">
-            <time>2025–</time>
-            <div><h3>University of Texas at Dallas</h3><p>CS PhD</p></div>
-          </div>
-          <div class="timeline-item">
-            <time>2024–2025</time>
-            <div>
-              <h3>Singapore Management University</h3>
-              <p>Research Assistant</p>
-              <p class="mentor-line">
-                Mentored by
-                <a href="https://dengyang17.github.io/" target="_blank" rel="noopener noreferrer">Yang Deng</a>
-                <span aria-hidden="true">↗</span>
-              </p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <time>2023–2024</time>
-            <div>
-              <h3>THUNLP · ModelBest · OpenBMB</h3>
-              <p>Research Intern</p>
-              <p class="mentor-line">
-                Mentored by
-                <a href="https://scholar.google.com/citations?user=5vm5yAMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Shuo Wang</a>
-                <span aria-hidden="true">↗</span>
-              </p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <time>2021–2024</time>
-            <div><h3>Beijing Language and Culture University</h3><p>M.Eng. in Computer Science and Technology</p></div>
-          </div>
-          <div class="timeline-item">
-            <time>2017–2021</time>
-            <div><h3>Sichuan University</h3><p>B.Eng. in Computer Science and Technology</p></div>
-          </div>
+        <button type="button" class="x" aria-label="Close">×</button>
+      </div>
+      <div id="big"></div>
+      <div class="zoomBottom">
+        <div id="zlinks"></div>
+        <div class="switch">
+          <button aria-label="Previous figure">←</button><span aria-live="polite"></span><button aria-label="Next figure">→</button>
         </div>
       </div>
-    </section>
-
-    <section class="contact-band" id="contact">
-      <div class="wrap contact-inner">
-        <h2>Contact</h2>
-        <div class="contact-links">
-          <a href="mailto:kelvin.yangzhiyu@outlook.com">kelvin.yangzhiyu@outlook.com <span aria-hidden="true">↗</span></a>
-          <a href="https://scholar.google.com/citations?user=KLbbYf0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/KevinCL16" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/zhiyu-yang-81b9961aa/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© <span id="current-year">2026</span> Zhiyu Yang</p>
-    </div>
-  </footer>
-
-  <script src="script.js?v=latest-news"></script>
-</body>
+    </dialog>
+  </body>
 </html>
